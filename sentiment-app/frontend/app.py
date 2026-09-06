@@ -12,8 +12,7 @@ import plotly.express as px
 # ---------------------------------------------------------------------------
 # Config
 # ---------------------------------------------------------------------------
-API_BASE = "https://sentiment-classifier-lstm-gru-rnn-production.up.railway.app"
-
+API_BASE = "http://localhost:8000"
 st.set_page_config(
     page_title="CineSense — AI Review Sentiment Analyzer",
     page_icon="🎬",
