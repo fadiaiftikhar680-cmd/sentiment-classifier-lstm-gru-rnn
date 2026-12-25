@@ -312,7 +312,7 @@ source venv/bin/activate
 ## 3. Install Dependencies
 
 ```bash
-cd backend
+cd sentiment-app/backend
 
 pip install -r requirements.txt
 ```
@@ -346,7 +346,7 @@ http://localhost:8000/docs
 Open another terminal and navigate to the frontend:
 
 ```bash
-cd frontend
+cd sentiment-app/frontend
 ```
 
 Start a local server:
